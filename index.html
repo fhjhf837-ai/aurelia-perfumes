@@ -1,0 +1,1930 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أوريليا للعطور | AURELIA PERFUMES</title>
+  <!-- Google Fonts: Amiri, Cairo for Arabic & Cinzel, Plus Jakarta Sans for English -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600;700&family=Cinzel:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --bg-primary: #090807;
+      --bg-secondary: #12100E;
+      --bg-card: #171412;
+      --bg-glass: rgba(18, 16, 14, 0.88);
+      --gold-primary: #D4AF37;
+      --gold-light: #F3E5AB;
+      --gold-dark: #997A15;
+      --text-main: #F8F5F0;
+      --text-muted: #A69F95;
+      --border-subtle: rgba(212, 175, 55, 0.18);
+      --border-strong: rgba(212, 175, 55, 0.45);
+      --transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      font-family: 'Cairo', sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    html[lang="en"] body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    h1, h2, h3, .serif-font {
+      font-family: 'Amiri', serif;
+    }
+
+    html[lang="en"] h1,
+    html[lang="en"] h2,
+    html[lang="en"] h3,
+    html[lang="en"] .serif-font {
+      font-family: 'Cinzel', serif;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: var(--bg-primary);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: var(--gold-dark);
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--gold-primary);
+    }
+
+    /* Navbar */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      background: var(--bg-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-subtle);
+      transition: var(--transition);
+    }
+
+    .nav-container {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: var(--text-main);
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border: 1px solid var(--gold-primary);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-primary);
+      font-size: 1.2rem;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--gold-primary);
+      line-height: 1.1;
+      letter-spacing: 0.5px;
+    }
+
+    .brand-sub {
+      font-size: 0.65rem;
+      letter-spacing: 2.5px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.8rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      inset-inline-start: 0;
+      width: 0;
+      height: 1px;
+      background: var(--gold-primary);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-primary);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .search-box {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-box input {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 0.45rem 2.2rem 0.45rem 0.9rem;
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.85rem;
+      width: 185px;
+      transition: var(--transition);
+    }
+
+    html[dir="ltr"] .search-box input {
+      padding: 0.45rem 0.9rem 0.45rem 2.2rem;
+    }
+
+    .search-box input:focus {
+      outline: none;
+      border-color: var(--gold-primary);
+      width: 225px;
+      background: rgba(255, 255, 255, 0.07);
+    }
+
+    .search-box svg {
+      position: absolute;
+      inset-inline-start: 10px;
+      width: 16px;
+      height: 16px;
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .pill-btn {
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid var(--border-subtle);
+      color: var(--gold-light);
+      padding: 0.42rem 0.85rem;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .pill-btn:hover {
+      border-color: var(--gold-primary);
+      background: rgba(212, 175, 55, 0.22);
+    }
+
+    .cart-btn {
+      position: relative;
+      background: transparent;
+      border: 1px solid var(--border-subtle);
+      color: var(--text-main);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .cart-btn:hover {
+      border-color: var(--gold-primary);
+      color: var(--gold-primary);
+    }
+
+    .cart-badge {
+      position: absolute;
+      top: -5px;
+      inset-inline-end: -5px;
+      background: var(--gold-primary);
+      color: #000;
+      font-size: 0.7rem;
+      font-weight: 700;
+      width: 19px;
+      height: 19px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 92vh;
+      padding: 8rem 1.5rem 4rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      background: 
+        radial-gradient(circle at 20% 30%, rgba(212, 175, 55, 0.14), transparent 45%),
+        radial-gradient(circle at 80% 75%, rgba(153, 122, 21, 0.12), transparent 50%),
+        linear-gradient(180deg, #090807 0%, #110E0B 100%);
+      border-bottom: 1px solid var(--border-subtle);
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      max-width: 1280px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      color: var(--gold-primary);
+      border: 1px solid var(--border-strong);
+      padding: 0.35rem 1rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      letter-spacing: 0.5px;
+      margin-bottom: 1.25rem;
+      background: rgba(212, 175, 55, 0.06);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.4rem, 5vw, 4.1rem);
+      line-height: 1.2;
+      margin-bottom: 1.25rem;
+      color: var(--text-main);
+    }
+
+    .hero h1 span {
+      color: var(--gold-primary);
+      display: block;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1.08rem;
+      max-width: 560px;
+      margin-bottom: 2rem;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-primary), #B8860B);
+      color: #090807;
+      border: none;
+      padding: 0.85rem 2rem;
+      border-radius: 6px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.98rem;
+      cursor: pointer;
+      text-decoration: none;
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      box-shadow: 0 8px 25px rgba(212, 175, 55, 0.25);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(212, 175, 55, 0.4);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text-main);
+      border: 1px solid var(--border-strong);
+      padding: 0.85rem 1.8rem;
+      border-radius: 6px;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.98rem;
+      cursor: pointer;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold-primary);
+      color: var(--gold-primary);
+      background: rgba(212, 175, 55, 0.06);
+    }
+
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero-bottle-card {
+      width: 100%;
+      max-width: 400px;
+      aspect-ratio: 4 / 5;
+      border-radius: 200px 200px 20px 20px;
+      background: #14110E;
+      border: 1px solid var(--border-strong);
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.8);
+    }
+
+    .hero-bottle-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.92) contrast(1.06);
+      transition: transform 0.7s ease;
+    }
+
+    .hero-bottle-card:hover img {
+      transform: scale(1.05);
+    }
+
+    .hero-bottle-card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(9, 8, 7, 0.75) 0%, transparent 45%);
+      pointer-events: none;
+    }
+
+    .floating-badge {
+      position: absolute;
+      bottom: 24px;
+      inset-inline-start: -16px;
+      background: rgba(23, 20, 18, 0.95);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--gold-primary);
+      padding: 0.85rem 1.25rem;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+      z-index: 3;
+    }
+
+    .floating-badge strong {
+      display: block;
+      color: var(--gold-primary);
+      font-size: 1rem;
+    }
+
+    .floating-badge span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Features Strip */
+    .features-strip {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem;
+      background: rgba(255,255,255,0.015);
+      border: 1px solid rgba(255,255,255,0.04);
+      border-radius: 10px;
+    }
+
+    .feature-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: rgba(212, 175, 55, 0.1);
+      color: var(--gold-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .feature-item h4 {
+      font-size: 0.98rem;
+      margin-bottom: 0.15rem;
+    }
+
+    .feature-item p {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    /* Section General */
+    section.catalog-section {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 5rem 1.5rem;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .section-header span {
+      color: var(--gold-primary);
+      font-size: 0.85rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 0.4rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+      margin-bottom: 0.75rem;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Category Filter */
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-bottom: 3rem;
+    }
+
+    .filter-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border-subtle);
+      padding: 0.55rem 1.4rem;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--gold-primary);
+      color: #090807;
+      border-color: var(--gold-primary);
+      font-weight: 700;
+    }
+
+    /* Products Grid */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(285px, 1fr));
+      gap: 2rem;
+    }
+
+    .product-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--gold-primary);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+    }
+
+    .product-badge {
+      position: absolute;
+      top: 14px;
+      inset-inline-start: 14px;
+      background: rgba(9, 8, 7, 0.85);
+      backdrop-filter: blur(6px);
+      border: 1px solid var(--gold-primary);
+      color: var(--gold-primary);
+      font-size: 0.75rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      z-index: 3;
+    }
+
+    .product-visual {
+      height: 275px;
+      background: #0E0C0A;
+      position: relative;
+      cursor: pointer;
+      overflow: hidden;
+    }
+
+    .product-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+      filter: brightness(0.92);
+    }
+
+    .product-card:hover .product-visual img {
+      transform: scale(1.08);
+      filter: brightness(1);
+    }
+
+    .product-visual::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(23, 20, 18, 0.95) 0%, transparent 45%);
+      pointer-events: none;
+    }
+
+    .quick-view-hint {
+      position: absolute;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%) translateY(8px);
+      background: rgba(18, 16, 14, 0.92);
+      border: 1px solid var(--border-strong);
+      color: var(--gold-light);
+      font-size: 0.78rem;
+      padding: 0.35rem 0.95rem;
+      border-radius: 999px;
+      opacity: 0;
+      transition: var(--transition);
+      z-index: 3;
+      white-space: nowrap;
+    }
+
+    .product-card:hover .quick-view-hint {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .product-info {
+      padding: 1.35rem 1.4rem 1.4rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .product-cat {
+      font-size: 0.78rem;
+      color: var(--gold-primary);
+      margin-bottom: 0.25rem;
+    }
+
+    .product-title {
+      font-size: 1.35rem;
+      margin-bottom: 0.4rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .product-title:hover {
+      color: var(--gold-primary);
+    }
+
+    .product-notes-preview {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      margin-bottom: 1.2rem;
+      flex-grow: 1;
+    }
+
+    .product-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      gap: 0.5rem;
+    }
+
+    .product-price {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--gold-light);
+    }
+
+    .product-price small {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    .add-btn {
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid var(--gold-primary);
+      color: var(--gold-primary);
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .add-btn:hover {
+      background: var(--gold-primary);
+      color: #090807;
+    }
+
+    /* Brand Story Banner */
+    .story-section {
+      background: var(--bg-secondary);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 5rem 1.5rem;
+    }
+
+    .story-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .story-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .stat-box {
+      border-inline-start: 2px solid var(--gold-primary);
+      padding-inline-start: 0.9rem;
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 1.6rem;
+      color: var(--gold-primary);
+      font-family: 'Amiri', serif;
+    }
+
+    .stat-box span {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    /* Quick View Modal */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.82);
+      backdrop-filter: blur(8px);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .modal-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 16px;
+      max-width: 840px;
+      width: 100%;
+      overflow: hidden;
+      position: relative;
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      box-shadow: 0 25px 70px rgba(0,0,0,0.85);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      inset-inline-end: 14px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(9, 8, 7, 0.75);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-main);
+      font-size: 1.2rem;
+      cursor: pointer;
+      z-index: 5;
+      transition: var(--transition);
+    }
+
+    .modal-close:hover {
+      background: var(--gold-primary);
+      color: #000;
+    }
+
+    .modal-visual {
+      background: #0E0C0A;
+      position: relative;
+      min-height: 340px;
+    }
+
+    .modal-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .modal-details {
+      padding: 2.2rem;
+    }
+
+    .pyramid-box {
+      background: rgba(255,255,255,0.02);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 1rem;
+      margin: 1.25rem 0;
+    }
+
+    .pyramid-box h4 {
+      color: var(--gold-primary);
+      font-size: 0.95rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .pyramid-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      padding: 0.35rem 0;
+      border-bottom: 1px dashed rgba(255,255,255,0.07);
+      gap: 1rem;
+    }
+
+    .pyramid-row:last-child {
+      border-bottom: none;
+    }
+
+    .pyramid-row span:first-child {
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    .size-selector {
+      display: flex;
+      gap: 0.75rem;
+      margin: 1.25rem 0;
+    }
+
+    .size-option {
+      flex: 1;
+      padding: 0.65rem;
+      border-radius: 8px;
+      border: 1px solid var(--border-subtle);
+      background: transparent;
+      color: var(--text-main);
+      font-family: inherit;
+      cursor: pointer;
+      text-align: center;
+      transition: var(--transition);
+    }
+
+    .size-option.active {
+      border-color: var(--gold-primary);
+      background: rgba(212, 175, 55, 0.15);
+      color: var(--gold-light);
+      font-weight: 700;
+    }
+
+    /* Cart Drawer */
+    .cart-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(4px);
+      z-index: 2100;
+      display: none;
+    }
+
+    .cart-overlay.open {
+      display: block;
+    }
+
+    .cart-drawer {
+      position: fixed;
+      top: 0;
+      inset-inline-end: -440px;
+      width: 100%;
+      max-width: 420px;
+      height: 100vh;
+      background: var(--bg-secondary);
+      border-inline-start: 1px solid var(--border-strong);
+      z-index: 2200;
+      display: flex;
+      flex-direction: column;
+      transition: inset-inline-end 0.35s ease;
+    }
+
+    .cart-drawer.open {
+      inset-inline-end: 0;
+    }
+
+    .cart-header {
+      padding: 1.4rem;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .cart-items {
+      flex-grow: 1;
+      overflow-y: auto;
+      padding: 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .cart-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 0.85rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+    }
+
+    .cart-item-thumb {
+      width: 56px;
+      height: 64px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1px solid var(--border-subtle);
+      flex-shrink: 0;
+    }
+
+    .qty-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 0.4rem;
+    }
+
+    .qty-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 4px;
+      border: 1px solid var(--border-subtle);
+      background: transparent;
+      color: var(--text-main);
+      cursor: pointer;
+    }
+
+    .qty-btn:hover {
+      border-color: var(--gold-primary);
+      color: var(--gold-primary);
+    }
+
+    .cart-footer {
+      padding: 1.4rem;
+      border-top: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+    }
+
+    .promo-box {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .promo-box input {
+      flex-grow: 1;
+      background: var(--bg-primary);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      padding: 0.55rem 0.8rem;
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.85rem;
+    }
+
+    .checkout-form {
+      display: none;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-top: 1rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .checkout-form.active {
+      display: flex;
+    }
+
+    .checkout-form input {
+      background: var(--bg-primary);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      padding: 0.65rem 0.85rem;
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.88rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #060504;
+      padding: 3.5rem 1.5rem 1.5rem;
+      border-top: 1px solid var(--border-subtle);
+      text-align: center;
+    }
+
+    .footer-brand {
+      font-size: 1.6rem;
+      color: var(--gold-primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-copy {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 2rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      inset-inline-start: 24px;
+      background: var(--bg-card);
+      border: 1px solid var(--gold-primary);
+      color: var(--text-main);
+      padding: 0.85rem 1.4rem;
+      border-radius: 8px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+      z-index: 3000;
+      transform: translateY(100px);
+      opacity: 0;
+      transition: var(--transition);
+    }
+
+    .toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .hero-grid, .story-container, .modal-box {
+        grid-template-columns: 1fr;
+      }
+      .hero-visual { order: -1; }
+      .hero-bottle-card { max-width: 310px; }
+      .search-box input { width: 130px; }
+      .search-box input:focus { width: 155px; }
+      .modal-visual { height: 240px; min-height: auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <div class="brand-icon">✦</div>
+        <div class="brand-text">
+          <span class="brand-title" data-i18n="brandTitle">أوريليا</span>
+          <span class="brand-sub">AURELIA PERFUMES</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#home" data-i18n="navHome">الرئيسية</a></li>
+        <li><a href="#collection" data-i18n="navCollection">المجموعات</a></li>
+        <li><a href="#story" data-i18n="navStory">قصتنا</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" id="searchInput" placeholder="ابحث عن عطر أو نوتة..." oninput="renderProducts()">
+        </div>
+
+        <button class="pill-btn" id="langToggle" onclick="toggleLanguage()" title="Switch Language">
+          🌐 <span id="langLabel">EN</span>
+        </button>
+
+        <button class="pill-btn" id="currencyToggle" onclick="toggleCurrency()" title="تغيير العملة">
+          <span id="currencyLabel">SAR</span>
+        </button>
+
+        <button class="cart-btn" onclick="openCart()" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-tag" data-i18n="heroTag">إصدارات النيش الفاخرة • 2026</span>
+        <h1>
+          <span data-i18n="heroTitleMain">فخامة العطر..</span>
+          <span data-i18n="heroTitleSub">تُروى في كل قطرة</span>
+        </h1>
+        <p data-i18n="heroDesc">
+          اكتشف تشكيلة أوريليا الحصرية من أندر زيوت العود الكمبودي، العنبر الملكي، والنفحات الفرنسية الراقية المصممة لتترك أثراً لا يُنسى.
+        </p>
+        <div class="hero-cta-group">
+          <a href="#collection" class="btn-gold" data-i18n="heroBtnExplore">استكشف التشكيلة</a>
+          <a href="#story" class="btn-outline" data-i18n="heroBtnStory">تعرف على الدار</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-bottle-card">
+          <img 
+            src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=85" 
+            alt="Aurelia Royal Perfume"
+            onerror="this.src=getFallbackBottle('AURELIA ROYAL')"
+          >
+          <div class="floating-badge">
+            <strong data-i18n="badgeTitle">تركيز Extrait 35%</strong>
+            <span data-i18n="badgeSub">ثبات يدوم لأكثر من 24 ساعة</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Strip -->
+  <div class="features-strip">
+    <div class="feature-item">
+      <div class="feature-icon">✦</div>
+      <div>
+        <h4 data-i18n="feat1Title">زيوت عطرية نقية 100%</h4>
+        <p data-i18n="feat1Desc">مستخلصة من أندر المصادر الطبيعية حول العالم</p>
+      </div>
+    </div>
+    <div class="feature-item">
+      <div class="feature-icon">❖</div>
+      <div>
+        <h4 data-i18n="feat2Title">تغليف ملكي فاخر</h4>
+        <p data-i18n="feat2Desc">صناديق مخملية مثالية للإهداء مع بطاقة إهداء</p>
+      </div>
+    </div>
+    <div class="feature-item">
+      <div class="feature-icon">✧</div>
+      <div>
+        <h4 data-i18n="feat3Title">شحن سريع ومؤمّن</h4>
+        <p data-i18n="feat3Desc">توصيل خلال 24-48 ساعة مع عينات مجانية</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Catalog Section -->
+  <section class="catalog-section" id="collection">
+    <div class="section-header">
+      <span data-i18n="catTag">المجموعة المختارة</span>
+      <h2 data-i18n="catTitle">عطور أوريليا الحصرية</h2>
+      <p data-i18n="catDesc">اختر توقيعك العطري الخاص من بين توليفاتنا الشرقية والفرنسية الفاخرة</p>
+    </div>
+
+    <div class="filter-tabs" id="filterTabs">
+      <button class="filter-btn active" data-filter="all" onclick="setFilter('all')" data-i18n="filterAll">الكل</button>
+      <button class="filter-btn" data-filter="oriental" onclick="setFilter('oriental')" data-i18n="filterOriental">عطور شرقية</button>
+      <button class="filter-btn" data-filter="french" onclick="setFilter('french')" data-i18n="filterFrench">عطور فرنسية</button>
+      <button class="filter-btn" data-filter="unisex" onclick="setFilter('unisex')" data-i18n="filterUnisex">للجنسين</button>
+      <button class="filter-btn" data-filter="sets" onclick="setFilter('sets')" data-i18n="filterSets">مجموعات خاصة</button>
+    </div>
+
+    <div class="products-grid" id="productsGrid"></div>
+  </section>
+
+  <!-- Brand Story Section -->
+  <section class="story-section" id="story">
+    <div class="story-container">
+      <div>
+        <span style="color: var(--gold-primary); font-size: 0.85rem; letter-spacing: 2px;" data-i18n="storyTag">فلسفة الدار</span>
+        <h2 style="font-size: 2.4rem; margin: 0.5rem 0 1rem;" data-i18n="storyTitle">حيث يلتقي سحر الشرق بأناقة باريس</h2>
+        <p style="color: var(--text-muted); margin-bottom: 1rem;" data-i18n="storyP1">
+          في دار أوريليا، نؤمن بأن العطر ليس مجرد رائحة، بل هو هوية وذاكرة تسبق حضورك وتبقى بعد رحيلك. يتم تعتيق كل زجاجة بعناية فائقة لضمان تناغم النوتات العليا مع القاعدة الخشبية الدافئة.
+        </p>
+        <div class="story-stats">
+          <div class="stat-box">
+            <strong>+45</strong>
+            <span data-i18n="stat1">مكوناً نادراً</span>
+          </div>
+          <div class="stat-box">
+            <strong>90 <small style="font-size:0.9rem" data-i18n="daysWord">يوم</small></strong>
+            <span data-i18n="stat2">فترة التعتيق</span>
+          </div>
+          <div class="stat-box">
+            <strong>100%</strong>
+            <span data-i18n="stat3">ضمان الثبات</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 16px; padding: 2.2rem;">
+        <h3 style="color: var(--gold-primary); font-size: 1.5rem; margin-bottom: 0.75rem;" data-i18n="giftTitle">هدية تليق بمن تحب</h3>
+        <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.25rem;" data-i18n="giftDesc">
+          استخدم كود الخصم الحصري عند إتمام الطلب للحصول على خصم 10% على جميع العطور والمجموعات:
+        </p>
+        <div style="background: #090807; border: 1px dashed var(--gold-primary); padding: 0.85rem; border-radius: 8px; text-align: center; font-weight: 700; letter-spacing: 3px; color: var(--gold-light); font-size: 1.15rem;">
+          AURELIA10
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-brand serif-font" data-i18n="brandFull">أوريليا للعطور | AURELIA PERFUMES</div>
+    <p style="color: var(--text-muted); font-size: 0.9rem;" data-i18n="footerTagline">عنوان الفخامة والتميز في عالم العطور النيش</p>
+    <div class="footer-copy" data-i18n="footerCopy">© 2026 أوريليا للعطور. جميع الحقوق محفوظة.</div>
+  </footer>
+
+  <!-- Quick View Modal -->
+  <div class="modal-overlay" id="productModal" onclick="closeModalOnBg(event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div class="modal-visual" id="modalVisual"></div>
+      <div class="modal-details">
+        <span class="product-cat" id="modalCat"></span>
+        <h2 id="modalTitle" style="font-size: 1.9rem; margin-bottom: 0.5rem;"></h2>
+        <p id="modalDesc" style="color: var(--text-muted); font-size: 0.92rem;"></p>
+
+        <div class="pyramid-box">
+          <h4 data-i18n="pyramidTitle">الهرم العطري</h4>
+          <div class="pyramid-row">
+            <span data-i18n="noteTopLabel">إفتتاحية العطر:</span>
+            <span id="modalTop" style="color: var(--text-main);"></span>
+          </div>
+          <div class="pyramid-row">
+            <span data-i18n="noteHeartLabel">قلب العطر:</span>
+            <span id="modalHeart" style="color: var(--text-main);"></span>
+          </div>
+          <div class="pyramid-row">
+            <span data-i18n="noteBaseLabel">قاعدة العطر:</span>
+            <span id="modalBase" style="color: var(--text-main);"></span>
+          </div>
+        </div>
+
+        <div>
+          <label style="font-size: 0.85rem; color: var(--text-muted);" data-i18n="selectSizeLabel">اختر الحجم:</label>
+          <div class="size-selector">
+            <button class="size-option active" id="size50Btn" onclick="selectSize(50)">50 ml</button>
+            <button class="size-option" id="size100Btn" onclick="selectSize(100)">100 ml</button>
+          </div>
+        </div>
+
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-top: 1.5rem; gap: 1rem;">
+          <div class="product-price" id="modalPrice" style="font-size: 1.4rem;"></div>
+          <button class="btn-gold" onclick="addFromModal()" data-i18n="addToCartBtn">أضف إلى السلة</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3 style="font-size: 1.4rem;" data-i18n="cartTitle">سلة التسوق</h3>
+      <button class="modal-close" style="position: static;" onclick="closeCart()">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItemsContainer"></div>
+
+    <div class="cart-footer">
+      <div class="promo-box">
+        <input type="text" id="promoInput" placeholder="كود الخصم (AURELIA10)">
+        <button class="add-btn" onclick="applyPromo()" data-i18n="applyBtn">تطبيق</button>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; margin-bottom: 0.4rem; font-size: 0.9rem; color: var(--text-muted);">
+        <span data-i18n="subtotalLabel">المجموع الفرعي:</span>
+        <span id="cartSubtotal">0</span>
+      </div>
+      <div id="discountRow" style="display: none; justify-content: space-between; margin-bottom: 0.4rem; font-size: 0.9rem; color: #4ADE80;">
+        <span data-i18n="discountLabel">الخصم (10%):</span>
+        <span id="cartDiscount">-0</span>
+      </div>
+      <div style="display: flex; justify-content: space-between; font-size: 1.15rem; font-weight: 700; color: var(--gold-light); margin-bottom: 1rem;">
+        <span data-i18n="totalLabel">الإجمالي:</span>
+        <span id="cartTotal">0</span>
+      </div>
+
+      <button class="btn-gold" style="width: 100%; justify-content: center;" id="showCheckoutBtn" onclick="toggleCheckoutForm()" data-i18n="checkoutBtn">
+        إتمام الطلب
+      </button>
+
+      <form class="checkout-form" id="checkoutForm" onsubmit="submitOrder(event)">
+        <input type="text" id="custName" required placeholder="الاسم الكامل">
+        <input type="tel" id="custPhone" required placeholder="رقم الجوال">
+        <input type="text" id="custCity" required placeholder="المدينة والعنوان">
+        <button type="submit" class="btn-gold" style="width: 100%; justify-content: center;" data-i18n="confirmOrderBtn">
+          تأكيد الطلب الآن
+        </button>
+      </form>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <script>
+    // Offline Fallback Generator (In case internet image fails to load)
+    function getFallbackBottle(title) {
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="400" height="450" viewBox="0 0 400 450">
+          <rect width="400" height="450" fill="#12100E"/>
+          <rect x="165" y="65" width="70" height="42" rx="6" fill="#D4AF37"/>
+          <rect x="115" y="115" width="170" height="250" rx="18" fill="#1C1814" stroke="#D4AF37" stroke-width="3"/>
+          <rect x="138" y="165" width="124" height="145" rx="6" fill="#090807" stroke="#D4AF37" stroke-width="1.5"/>
+          <text x="200" y="215" fill="#D4AF37" font-family="serif" font-size="18" font-weight="bold" text-anchor="middle">AURELIA</text>
+          <text x="200" y="248" fill="#F8F5F0" font-family="sans-serif" font-size="13" text-anchor="middle">${title}</text>
+        </svg>`;
+      return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+    }
+
+    // Translations Dictionary (Arabic & English)
+    const i18n = {
+      ar: {
+        brandTitle: "أوريليا",
+        brandFull: "أوريليا للعطور | AURELIA PERFUMES",
+        navHome: "الرئيسية",
+        navCollection: "المجموعات",
+        navStory: "قصتنا",
+        searchPlaceholder: "ابحث عن عطر أو نوتة...",
+        heroTag: "إصدارات النيش الفاخرة • 2026",
+        heroTitleMain: "فخامة العطر..",
+        heroTitleSub: "تُروى في كل قطرة",
+        heroDesc: "اكتشف تشكيلة أوريليا الحصرية من أندر زيوت العود الكمبودي، العنبر الملكي، والنفحات الفرنسية الراقية المصممة لتترك أثراً لا يُنسى.",
+        heroBtnExplore: "استكشف التشكيلة",
+        heroBtnStory: "تعرف على الدار",
+        badgeTitle: "تركيز Extrait 35%",
+        badgeSub: "ثبات يدوم لأكثر من 24 ساعة",
+        feat1Title: "زيوت عطرية نقية 100%",
+        feat1Desc: "مستخلصة من أندر المصادر الطبيعية حول العالم",
+        feat2Title: "تغليف ملكي فاخر",
+        feat2Desc: "صناديق مخملية مثالية للإهداء مع بطاقة إهداء",
+        feat3Title: "شحن سريع ومؤمّن",
+        feat3Desc: "توصيل خلال 24-48 ساعة مع عينات مجانية",
+        catTag: "المجموعة المختارة",
+        catTitle: "عطور أوريليا الحصرية",
+        catDesc: "اختر توقيعك العطري الخاص من بين توليفاتنا الشرقية والفرنسية الفاخرة",
+        filterAll: "الكل",
+        filterOriental: "عطور شرقية",
+        filterFrench: "عطور فرنسية",
+        filterUnisex: "للجنسين",
+        filterSets: "مجموعات خاصة",
+        quickView: "معاينة الهرم العطري",
+        addToCartBtn: "أضف إلى السلة",
+        storyTag: "فلسفة الدار",
+        storyTitle: "حيث يلتقي سحر الشرق بأناقة باريس",
+        storyP1: "في دار أوريليا، نؤمن بأن العطر ليس مجرد رائحة، بل هو هوية وذاكرة تسبق حضورك وتبقى بعد رحيلك. يتم تعتيق كل زجاجة بعناية فائقة لضمان تناغم النوتات العليا مع القاعدة الخشبية الدافئة.",
+        daysWord: "يوم",
+        stat1: "مكوناً نادراً",
+        stat2: "فترة التعتيق",
+        stat3: "ضمان الثبات",
+        giftTitle: "هدية تليق بمن تحب",
+        giftDesc: "استخدم كود الخصم الحصري عند إتمام الطلب للحصول على خصم 10% على جميع العطور والمجموعات:",
+        footerTagline: "عنوان الفخامة والتميز في عالم العطور النيش",
+        footerCopy: "© 2026 أوريليا للعطور. جميع الحقوق محفوظة.",
+        pyramidTitle: "الهرم العطري",
+        noteTopLabel: "إفتتاحية العطر:",
+        noteHeartLabel: "قلب العطر:",
+        noteBaseLabel: "قاعدة العطر:",
+        selectSizeLabel: "اختر الحجم:",
+        cartTitle: "سلة التسوق",
+        emptyCart: "سلة التسوق فارغة حالياً",
+        promoPlaceholder: "كود الخصم (AURELIA10)",
+        applyBtn: "تطبيق",
+        subtotalLabel: "المجموع الفرعي:",
+        discountLabel: "الخصم (10%):",
+        totalLabel: "الإجمالي:",
+        checkoutBtn: "إتمام الطلب",
+        namePlaceholder: "الاسم الكامل",
+        phonePlaceholder: "رقم الجوال",
+        cityPlaceholder: "المدينة والعنوان",
+        confirmOrderBtn: "تأكيد الطلب الآن",
+        toastAdded: "تمت إضافة العطر إلى السلة بنجاح ✦",
+        toastPromoOk: "تم تفعيل كود الخصم AURELIA10 بنجاح!",
+        toastPromoErr: "كود الخصم غير صحيح. جرب AURELIA10",
+        toastOrderOk: "شكراً لك! تم استلام طلبك بنجاح وسنتواصل معك قريباً ✦",
+        noResults: "لا توجد عطور مطابقة لبحثك.",
+        currencySAR: "ر.س",
+        currencyEGP: "ج.م"
+      },
+      en: {
+        brandTitle: "AURELIA",
+        brandFull: "AURELIA PERFUMES | أوريليا للعطور",
+        navHome: "Home",
+        navCollection: "Collection",
+        navStory: "Our Story",
+        searchPlaceholder: "Search perfume or note...",
+        heroTag: "NICHE HAUTE PARFUMERIE • 2026",
+        heroTitleMain: "Luxury Scents..",
+        heroTitleSub: "Told in Every Drop",
+        heroDesc: "Discover Aurelia’s exclusive collection of rare Cambodian Oud, Royal Amber, and refined French accords crafted to leave an unforgettable signature.",
+        heroBtnExplore: "Explore Collection",
+        heroBtnStory: "Discover the House",
+        badgeTitle: "Extrait 35% Concentration",
+        badgeSub: "Long-lasting sillage over 24 hours",
+        feat1Title: "100% Pure Essential Oils",
+        feat1Desc: "Sourced from the rarest botanicals worldwide",
+        feat2Title: "Royal Velvet Packaging",
+        feat2Desc: "Luxury gift boxes with complimentary gift card",
+        feat3Title: "Fast Insured Delivery",
+        feat3Desc: "Delivered in 24–48h with complimentary samples",
+        catTag: "CURATED SELECTION",
+        catTitle: "Aurelia Exclusive Fragrances",
+        catDesc: "Choose your signature scent from our Oriental and French master blends",
+        filterAll: "All",
+        filterOriental: "Oriental",
+        filterFrench: "French",
+        filterUnisex: "Unisex",
+        filterSets: "Gift Sets",
+        quickView: "View Scent Pyramid",
+        addToCartBtn: "Add to Cart",
+        storyTag: "HOUSE PHILOSOPHY",
+        storyTitle: "Where Eastern Mystique Meets Parisian Elegance",
+        storyP1: "At Maison Aurelia, we believe fragrance is more than a scent—it is an identity and a memory that precedes your arrival and lingers long after. Every flacon is aged with precision for seamless harmony.",
+        daysWord: "Days",
+        stat1: "Rare Ingredients",
+        stat2: "Maceration Period",
+        stat3: "Longevity Guarantee",
+        giftTitle: "A Gift Worthy of Loved Ones",
+        giftDesc: "Apply our exclusive promo code at checkout to enjoy 10% off all perfumes and luxury sets:",
+        footerTagline: "The Pinnacle of Luxury & Distinction in Niche Perfumery",
+        footerCopy: "© 2026 AURELIA PERFUMES. All rights reserved.",
+        pyramidTitle: "Olfactory Pyramid",
+        noteTopLabel: "Top Notes:",
+        noteHeartLabel: "Heart Notes:",
+        noteBaseLabel: "Base Notes:",
+        selectSizeLabel: "Select Volume:",
+        cartTitle: "Shopping Bag",
+        emptyCart: "Your shopping bag is currently empty",
+        promoPlaceholder: "Promo Code (AURELIA10)",
+        applyBtn: "Apply",
+        subtotalLabel: "Subtotal:",
+        discountLabel: "Discount (10%):",
+        totalLabel: "Total:",
+        checkoutBtn: "Proceed to Checkout",
+        namePlaceholder: "Full Name",
+        phonePlaceholder: "Phone Number",
+        cityPlaceholder: "City & Delivery Address",
+        confirmOrderBtn: "Confirm Order Now",
+        toastAdded: "Added to your shopping bag ✦",
+        toastPromoOk: "Promo code AURELIA10 applied successfully!",
+        toastPromoErr: "Invalid promo code. Try AURELIA10",
+        toastOrderOk: "Thank you! Your order is confirmed and will be dispatched soon ✦",
+        noResults: "No fragrances match your search.",
+        currencySAR: "SAR",
+        currencyEGP: "EGP"
+      }
+    };
+
+    // Bilingual Perfume Catalog with High-Resolution Real Perfume Photos
+    const products = [
+      {
+        id: 1,
+        category: "oriental",
+        image: "https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=700&q=85",
+        badge: { ar: "الأكثر مبيعاً", en: "Bestseller" },
+        name: { ar: "عود ملكي", en: "Royal Oud" },
+        catLabel: { ar: "عطر شرقي فاخر", en: "Luxury Oriental" },
+        desc: {
+          ar: "توليفة مهيبة تجمع بين العود الكمبودي المعتق والزعفران الأحمر مع لمسة دافئة من العنبر.",
+          en: "A majestic blend uniting aged Cambodian Oud and red saffron with a warm amber embrace."
+        },
+        notes: {
+          top: { ar: "الزعفران، الهيل، البرغموت", en: "Saffron, Cardamom, Bergamot" },
+          heart: { ar: "الورد الدمشقي، البخور الملكي", en: "Damask Rose, Royal Incense" },
+          base: { ar: "العود الكمبودي، العنبر، خشب الصندل", en: "Cambodian Oud, Amber, Sandalwood" }
+        },
+        price50SAR: 340,
+        price100SAR: 520
+      },
+      {
+        id: 2,
+        category: "french",
+        image: "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=700&q=85",
+        badge: { ar: "جديد", en: "New" },
+        name: { ar: "سحر باريس", en: "Parisian Velvet" },
+        catLabel: { ar: "عطر فرنسي زهري", en: "French Floral" },
+        desc: {
+          ar: "نفحات باريسية ناعمة من زهرة السوسن والياسمين الأبيض تستقر على قاعدة من الفانيليا والمسك.",
+          en: "Soft Parisian whispers of iris and white jasmine resting upon Madagascar vanilla and white musk."
+        },
+        notes: {
+          top: { ar: "الكمثرى، اليوسفي الإيطالي", en: "Pear, Italian Mandarin" },
+          heart: { ar: "زهرة السوسن، الياسمين، زهر البرتقال", en: "Iris, Jasmine, Orange Blossom" },
+          base: { ar: "فانيليا مدغشقر، المسك الأبيض، الباتشولي", en: "Madagascar Vanilla, White Musk, Patchouli" }
+        },
+        price50SAR: 290,
+        price100SAR: 450
+      },
+      {
+        id: 3,
+        category: "unisex",
+        image: "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=700&q=85",
+        badge: { ar: "نخبة النيش", en: "Niche Elite" },
+        name: { ar: "عنبر الليل", en: "Nocturnal Amber" },
+        catLabel: { ar: "عطر للجنسين", en: "Unisex Signature" },
+        desc: {
+          ar: "عطر غامض وجذاب يوازن بين حرارة القرفة وحلاوة التونكا مع العنبر الذهبي الدافئ.",
+          en: "A mysterious, magnetic fragrance balancing spiced cinnamon and tonka bean with golden amber."
+        },
+        notes: {
+          top: { ar: "القرفة السيلانية، الفلفل الوردي", en: "Ceylon Cinnamon, Pink Pepper" },
+          heart: { ar: "العنبر الذهبي، اللبان العماني", en: "Golden Amber, Omani Frankincense" },
+          base: { ar: "حبوب التونكا، الجاوي، خشب الأرز", en: "Tonka Bean, Benzoin, Cedarwood" }
+        },
+        price50SAR: 320,
+        price100SAR: 490
+      },
+      {
+        id: 4,
+        category: "oriental",
+        image: "https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=700&q=85",
+        badge: { ar: "إصدار محدود", en: "Limited Edition" },
+        name: { ar: "ذهب الصحراء", en: "Desert Gold" },
+        catLabel: { ar: "عطر شرقي جلدي", en: "Oriental Leather" },
+        desc: {
+          ar: "قوة الجلود المدبوغة الفاخرة ممزوجة بدخان العود ونجيل الهند لحضور استثنائي.",
+          en: "Bold tanned leather infused with smoky oud and earthy vetiver for a commanding presence."
+        },
+        notes: {
+          top: { ar: "الزعتر البري، توت العرعر", en: "Wild Thyme, Juniper Berries" },
+          heart: { ar: "الجلد المدبوغ، السوسن الأسود", en: "Tanned Leather, Black Iris" },
+          base: { ar: "العود الهندي، نجيل الهند، العنبر الرمادي", en: "Indian Oud, Vetiver, Ambergris" }
+        },
+        price50SAR: 360,
+        price100SAR: 550
+      },
+      {
+        id: 5,
+        category: "french",
+        image: "https://images.unsplash.com/photo-1587017539504-67cfbddac569?auto=format&fit=crop&w=700&q=85",
+        badge: { ar: "أنيق", en: "Signature" },
+        name: { ar: "نسمة اللافندر", en: "Lavande Royale" },
+        catLabel: { ar: "عطر فرنسي أروماتيك", en: "French Aromatic" },
+        desc: {
+          ar: "انتعاش اللافندر الفرنسي مع البرغموت المنعش وقاعدة خشبية ناعمة تناسب كل الأوقات.",
+          en: "Crisp French lavender paired with zesty bergamot and a smooth woody dry-down for all occasions."
+        },
+        notes: {
+          top: { ar: "البرغموت، الليمون الصقلي", en: "Bergamot, Sicilian Lemon" },
+          heart: { ar: "اللافندر الفرنسي، إكليل الجبل", en: "French Lavender, Rosemary" },
+          base: { ar: "خشب الصندل، طحلب البلوط، المسك", en: "Sandalwood, Oakmoss, Musk" }
+        },
+        price50SAR: 270,
+        price100SAR: 420
+      },
+      {
+        id: 6,
+        category: "unisex",
+        image: "https://images.unsplash.com/photo-1585386959984-a4155224a1ad?auto=format&fit=crop&w=700&q=85",
+        badge: { ar: "مفضل العملاء", en: "Top Rated" },
+        name: { ar: "مسك الغزال الأبيض", en: "White Musk Elixir" },
+        catLabel: { ar: "عطر للجنسين", en: "Unisex Pure" },
+        desc: {
+          ar: "نقاء المسك الأبيض الفاخر مع لمسات بودرية ناعمة وزهور القطن البيضاء.",
+          en: "Pure velvety white musk accented with soft powdery nuances and fresh cotton blossoms."
+        },
+        notes: {
+          top: { ar: "الألدهيدات النظيفة، زهر القطن", en: "Clean Aldehydes, Cotton Flower" },
+          heart: { ar: "الورد الأبيض، زنبق الوادي", en: "White Rose, Lily of the Valley" },
+          base: { ar: "المسك الأبيض الملكي، الكشمير", en: "Royal White Musk, Cashmeran" }
+        },
+        price50SAR: 280,
+        price100SAR: 430
+      },
+      {
+        id: 7,
+        category: "sets",
+        image: "https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?auto=format&fit=crop&w=700&q=85",
+        badge: { ar: "توفير 20%", en: "Save 20%" },
+        name: { ar: "طقم أوريليا الملكي", en: "Aurelia Royal Discovery Set" },
+        catLabel: { ar: "مجموعة خاصة (4 عطور)", en: "Luxury Set (4 x 30ml)" },
+        desc: {
+          ar: "صندوق مخملي فاخر يضم أشهر 4 عطور من دار أوريليا بحجم 30 مل لكل زجاجة.",
+          en: "A velvet presentation box housing Aurelia's 4 iconic fragrances in 30ml travel flacons."
+        },
+        notes: {
+          top: { ar: "تشكيلة متنوعة شرقية وفرنسية", en: "Curated Oriental & French Selection" },
+          heart: { ar: "عود ملكي، سحر باريس، عنبر الليل", en: "Royal Oud, Parisian Velvet, Nocturnal Amber" },
+          base: { ar: "مسك الغزال الأبيض مع بطاقة إهداء", en: "White Musk Elixir + Velvet Gift Card" }
+        },
+        price50SAR: 590,
+        price100SAR: 590
+      },
+      {
+        id: 8,
+        category: "sets",
+        image: "https://images.unsplash.com/photo-1590736704728-f4730bb30770?auto=format&fit=crop&w=700&q=85",
+        badge: { ar: "للإهداء", en: "Gift Box" },
+        name: { ar: "ثنائي الشرق والغرب", en: "East & West Duo Set" },
+        catLabel: { ar: "مجموعة ثنائية فاخرة", en: "Luxury Duo Set" },
+        desc: {
+          ar: "يجمع بين فخامة عود ملكي ونعومة سحر باريس في علبة إهداء مذهبة.",
+          en: "Pairs the richness of Royal Oud with the grace of Parisian Velvet in a gold-embossed box."
+        },
+        notes: {
+          top: { ar: "الزعفران والبرغموت الإيطالي", en: "Saffron & Italian Bergamot" },
+          heart: { ar: "الورد الدمشقي وزهرة السوسن", en: "Damask Rose & Florentine Iris" },
+          base: { ar: "العود الكمبودي والفانيليا", en: "Cambodian Oud & Vanilla" }
+        },
+        price50SAR: 490,
+        price100SAR: 740
+      }
+    ];
+
+    // App State
+    let currentLang = 'ar';
+    let currentCurrency = 'SAR'; // 'SAR' or 'EGP'
+    const EGP_RATE = 13;
+    let activeFilter = 'all';
+    let cart = [];
+    let promoApplied = false;
+    let selectedModalProduct = null;
+    let selectedModalSize = 50;
+
+    function formatPrice(sarAmount) {
+      const val = currentCurrency === 'SAR' ? sarAmount : Math.round(sarAmount * EGP_RATE);
+      const unit = currentCurrency === 'SAR' ? i18n[currentLang].currencySAR : i18n[currentLang].currencyEGP;
+      return `${val.toLocaleString()} ${unit}`;
+    }
+
+    // Toggle Language (Arabic <-> English)
+    function toggleLanguage() {
+      currentLang = currentLang === 'ar' ? 'en' : 'ar';
+      document.documentElement.lang = currentLang;
+      document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+      document.getElementById('langLabel').textContent = currentLang === 'ar' ? 'EN' : 'عربي';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[currentLang][key]) {
+          el.textContent = i18n[currentLang][key];
+        }
+      });
+
+      document.getElementById('searchInput').placeholder = i18n[currentLang].searchPlaceholder;
+      document.getElementById('promoInput').placeholder = i18n[currentLang].promoPlaceholder;
+      document.getElementById('custName').placeholder = i18n[currentLang].namePlaceholder;
+      document.getElementById('custPhone').placeholder = i18n[currentLang].phonePlaceholder;
+      document.getElementById('custCity').placeholder = i18n[currentLang].cityPlaceholder;
+
+      renderProducts();
+      renderCart();
+      if (selectedModalProduct) {
+        openModal(selectedModalProduct.id);
+      }
+    }
+
+    // Toggle Currency (SAR <-> EGP)
+    function toggleCurrency() {
+      currentCurrency = currentCurrency === 'SAR' ? 'EGP' : 'SAR';
+      document.getElementById('currencyLabel').textContent = currentCurrency;
+      renderProducts();
+      renderCart();
+      if (selectedModalProduct) {
+        updateModalPrice();
+      }
+    }
+
+    function setFilter(cat) {
+      activeFilter = cat;
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-filter') === cat);
+      });
+      renderProducts();
+    }
+
+    // Render Products Grid with Real Images
+    function renderProducts() {
+      const grid = document.getElementById('productsGrid');
+      const query = document.getElementById('searchInput').value.trim().toLowerCase();
+
+      const filtered = products.filter(p => {
+        const matchesCat = activeFilter === 'all' || p.category === activeFilter;
+        const searchable = `${p.name.ar} ${p.name.en} ${p.notes.top.ar} ${p.notes.top.en} ${p.notes.base.ar} ${p.notes.base.en}`.toLowerCase();
+        const matchesSearch = searchable.includes(query);
+        return matchesCat && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<p style="grid-column: 1/-1; text-align: center; color: var(--text-muted); padding: 3rem 0;">${i18n[currentLang].noResults}</p>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(p => `
+        <div class="product-card">
+          <span class="product-badge">${p.badge[currentLang]}</span>
+          <div class="product-visual" onclick="openModal(${p.id})">
+            <img 
+              src="${p.image}" 
+              alt="${p.name[currentLang]}" 
+              loading="lazy"
+              onerror="this.src=getFallbackBottle('${p.name.en.toUpperCase()}')"
+            >
+            <span class="quick-view-hint">${i18n[currentLang].quickView}</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">${p.catLabel[currentLang]}</span>
+            <h3 class="product-title" onclick="openModal(${p.id})">${p.name[currentLang]}</h3>
+            <p class="product-notes-preview">${p.notes.top[currentLang]} • ${p.notes.base[currentLang]}</p>
+            <div class="product-footer">
+              <div class="product-price">
+                ${formatPrice(p.price50SAR)} <small>/ 50ml</small>
+              </div>
+              <button class="add-btn" onclick="addToCart(${p.id}, 50)">
+                ${i18n[currentLang].addToCartBtn}
+              </button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Quick View Modal
+    function openModal(productId) {
+      const p = products.find(item => item.id === productId);
+      if (!p) return;
+      selectedModalProduct = p;
+      selectedModalSize = 50;
+
+      document.getElementById('modalVisual').innerHTML = `
+        <img 
+          src="${p.image}" 
+          alt="${p.name[currentLang]}"
+          onerror="this.src=getFallbackBottle('${p.name.en.toUpperCase()}')"
+        >
+      `;
+      document.getElementById('modalCat').textContent = p.catLabel[currentLang];
+      document.getElementById('modalTitle').textContent = p.name[currentLang];
+      document.getElementById('modalDesc').textContent = p.desc[currentLang];
+      document.getElementById('modalTop').textContent = p.notes.top[currentLang];
+      document.getElementById('modalHeart').textContent = p.notes.heart[currentLang];
+      document.getElementById('modalBase').textContent = p.notes.base[currentLang];
+
+      document.getElementById('size50Btn').classList.add('active');
+      document.getElementById('size100Btn').classList.remove('active');
+      updateModalPrice();
+
+      document.getElementById('productModal').classList.add('open');
+    }
+
+    function selectSize(size) {
+      selectedModalSize = size;
+      document.getElementById('size50Btn').classList.toggle('active', size === 50);
+      document.getElementById('size100Btn').classList.toggle('active', size === 100);
+      updateModalPrice();
+    }
+
+    function updateModalPrice() {
+      if (!selectedModalProduct) return;
+      const sar = selectedModalSize === 50 ? selectedModalProduct.price50SAR : selectedModalProduct.price100SAR;
+      document.getElementById('modalPrice').textContent = formatPrice(sar);
+    }
+
+    function addFromModal() {
+      if (!selectedModalProduct) return;
+      addToCart(selectedModalProduct.id, selectedModalSize);
+      closeModal();
+    }
+
+    function closeModal() {
+      document.getElementById('productModal').classList.remove('open');
+      selectedModalProduct = null;
+    }
+
+    function closeModalOnBg(e) {
+      if (e.target.id === 'productModal') closeModal();
+    }
+
+    // Cart Functions
+    function addToCart(productId, size = 50) {
+      const product = products.find(p => p.id === productId);
+      if (!product) return;
+
+      const existing = cart.find(item => item.id === productId && item.size === size);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ id: productId, size, qty: 1 });
+      }
+
+      renderCart();
+      showToast(i18n[currentLang].toastAdded);
+    }
+
+    function updateQty(index, delta) {
+      cart[index].qty += delta;
+      if (cart[index].qty <= 0) {
+        cart.splice(index, 1);
+      }
+      renderCart();
+    }
+
+    function applyPromo() {
+      const code = document.getElementById('promoInput').value.trim().toUpperCase();
+      if (code === 'AURELIA10') {
+        promoApplied = true;
+        showToast(i18n[currentLang].toastPromoOk);
+        renderCart();
+      } else {
+        showToast(i18n[currentLang].toastPromoErr);
+      }
+    }
+
+    function renderCart() {
+      const container = document.getElementById('cartItemsContainer');
+      const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById('cartCount').textContent = totalCount;
+
+      if (cart.length === 0) {
+        container.innerHTML = `<p style="text-align: center; color: var(--text-muted); margin-top: 3rem;">${i18n[currentLang].emptyCart}</p>`;
+        document.getElementById('cartSubtotal').textContent = formatPrice(0);
+        document.getElementById('cartTotal').textContent = formatPrice(0);
+        document.getElementById('discountRow').style.display = 'none';
+        return;
+      }
+
+      let subtotalSAR = 0;
+
+      container.innerHTML = cart.map((item, idx) => {
+        const p = products.find(prod => prod.id === item.id);
+        const unitSAR = item.size === 50 ? p.price50SAR : p.price100SAR;
+        subtotalSAR += unitSAR * item.qty;
+
+        return `
+          <div class="cart-item">
+            <img src="${p.image}" alt="${p.name[currentLang]}" class="cart-item-thumb" onerror="this.src=getFallbackBottle('${p.name.en.toUpperCase()}')">
+            <div style="flex-grow: 1;">
+              <strong style="display: block; font-size: 0.98rem;">${p.name[currentLang]} (${item.size}ml)</strong>
+              <span style="color: var(--gold-primary); font-size: 0.85rem;">${formatPrice(unitSAR)}</span>
+              <div class="qty-controls">
+                <button class="qty-btn" onclick="updateQty(${idx}, -1)">-</button>
+                <span style="font-size: 0.9rem; min-width: 20px; text-align: center;">${item.qty}</span>
+                <button class="qty-btn" onclick="updateQty(${idx}, 1)">+</button>
+              </div>
+            </div>
+            <div style="font-weight: 700; color: var(--gold-light); font-size: 0.95rem;">
+              ${formatPrice(unitSAR * item.qty)}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const discountSAR = promoApplied ? Math.round(subtotalSAR * 0.1) : 0;
+      const finalSAR = subtotalSAR - discountSAR;
+
+      document.getElementById('cartSubtotal').textContent = formatPrice(subtotalSAR);
+      if (promoApplied) {
+        document.getElementById('discountRow').style.display = 'flex';
+        document.getElementById('cartDiscount').textContent = `-${formatPrice(discountSAR)}`;
+      } else {
+        document.getElementById('discountRow').style.display = 'none';
+      }
+      document.getElementById('cartTotal').textContent = formatPrice(finalSAR);
+    }
+
+    function openCart() {
+      document.getElementById('cartOverlay').classList.add('open');
+      document.getElementById('cartDrawer').classList.add('open');
+    }
+
+    function closeCart() {
+      document.getElementById('cartOverlay').classList.remove('open');
+      document.getElementById('cartDrawer').classList.remove('open');
+      document.getElementById('checkoutForm').classList.remove('active');
+    }
+
+    function toggleCheckoutForm() {
+      if (cart.length === 0) return;
+      document.getElementById('checkoutForm').classList.toggle('active');
+    }
+
+    function submitOrder(e) {
+      e.preventDefault();
+      cart = [];
+      promoApplied = false;
+      document.getElementById('promoInput').value = '';
+      document.getElementById('checkoutForm').reset();
+      renderCart();
+      closeCart();
+      showToast(i18n[currentLang].toastOrderOk);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 3200);
+    }
+
+    // Initialize Page
+    renderProducts();
+    renderCart();
+  </script>
+</body>
+</html>
